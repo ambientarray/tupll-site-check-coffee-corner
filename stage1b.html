@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tupll Site Check (Stage 1b preview)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&family=Geist+Mono&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="site"><div class="wrap"><a href="stage1b.html"><img src="tupll-logo.png" alt="Tupll"></a><a class="util" href="sample.html">See a sample report</a></div></header>
+
+<main>
+  <div class="wrap" style="padding-top: 16px;"><div class="mocknote"><strong>Mockup note, not part of the page.</strong> Stage 1b first screen, for when the free lookup exists. Everything below the hero matches <a href="index.html">the Stage 1a landing page</a>. The button always opens the sample address result.</div></div>
+
+  <section class="hero-photo" aria-label="Check an address" style="margin-top: 16px;">
+    <div class="inner">
+      <p class="lbl">For independent shop owners, entrepreneurs and investors</p>
+      <h1 class="h1">Check the area before signing your lease.</h1>
+      <p class="lead">See the coffee shops, residents, and jobs within 1, 2, and 3 miles of any Texas address. Free, instant, no login.</p>
+      <form class="searchpanel" onsubmit="location.href='lookup.html'; return false;">
+        <div><label class="fl" for="btype">Business type</label><select class="select input" id="btype" name="type"><option value="coffee-shop" selected>Coffee shop</option></select></div>
+        <div><label class="fl" for="addr">Texas street address</label><input class="input" id="addr" name="address" placeholder="Street address, city, Texas ZIP" autocomplete="street-address"></div>
+        <button class="btn btn-primary" type="submit">Show what is nearby</button>
+        <p class="panel-note">The lookup is free. Full location reports prepared by Tupll: $139 for one address, with volume pricing for two to ten. Texas addresses only. <a href="sample.html">See a sample report</a></p>
+      </form>
+    </div>
+    <span class="credit">Aerial photograph: USGS, South Austin</span>
+  </section>
+</main>
+
+<footer class="site"><div class="wrap"><div class="rule" style="margin-bottom: 20px;"></div><p class="help">Tupll Site Check.</p><div class="links"><a class="help" href="terms.html">Terms</a><a class="help" href="terms.html#refunds">Refund policy</a><a class="help" href="terms.html#privacy">Privacy</a></div></div></footer>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="data/sample.js"></script>
+<script src="map.js"></script>
+</body>
+</html>
